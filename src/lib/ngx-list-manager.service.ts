@@ -52,7 +52,7 @@ export class NgxListManager<T> {
   remove(item: T){
     const exists = this.exists(item);
     if(exists){
-      this._list = this._list.filter((e)=>e!==item);
+      this._list = this._list.filter((e)=>JSON.stringify(e)!==JSON.stringify(item));
     }
   }
 
